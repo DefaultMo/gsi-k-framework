@@ -1,6 +1,6 @@
 # GSI-K Framework
 
-The engineering skeleton of a live trading system, published as a standalone
+The engineering skeleton of a trading-system prototype, published as a standalone
 framework: a signal/execution-separated backtesting harness with deterministic
 replay, ATR-based bracket sizing, SHA-256 session provenance, and an auditable
 multi-sheet Excel test battery — all in Rust.
